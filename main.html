@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML5</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      h2 {
+        color: white;
+      }
+      a {
+        color: white;
+        text-decoration: none;
+        font-size: 17px;
+      }
+      header {
+        width: auto;
+        display: flex;
+        justify-content: space-between;
+        background-color: rgb(0, 0, 0);
+        padding: 5px;
+      }
+      header > .div-1 {
+        display: flex;
+        align-items: center;
+      }
+
+      header > .div-1 > img {
+        width: 30%;
+        height: 70%;
+      }
+
+      header > .div-2 {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .parent-div{
+        display: flex;
+      }
+
+      .left-div{
+        width: 50%;
+        padding: 20px;
+        border: solid 1px black;
+      }
+      .left-div > section > dt {
+        font-size: 25px;
+        font-weight: bold;
+      }
+
+      .left-div > section > dd{
+        line-height: 25px;
+        font-size: 20px;
+      }
+
+      .left-div > article > p {
+        font-size: 25px;
+        line-height: 35px;
+      }
+
+      .right-div{
+        width: 50%;
+        padding: 10px;
+        border: solid 1px black;
+      }
+
+      .right-div > img{
+        width: 100%;
+        height: 100%;
+      }
+
+      footer {
+        width: 100%;
+        height: 100px;
+        background-color: black;
+        color: white;
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: monospace;
+        font-size: 15px;
+      }
+
+      .f-text {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+
+     
+
+      span {
+        font-family: cursive;
+        font-size: 20px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="div-1">
+        <h2>HTML5</h2>
+        <img src="assets/html.png" alt="" />
+      </div>
+      <div class="div-2">
+        <a href="basic-tags.html">Basic Tags</a>
+        <a href="formatting-tags.html">Formatting Tags</a>
+        <a href="marquee-tag.html">Marquee Tag</a>
+        <a href="lists.html">List</a>
+        <a href="tables.html">Table</a>
+        <a href="multimedia.html">Multimedia</a>
+      </div>
+    </header>
+
+    <div class="parent-div">
+
+      <div class="left-div">
+         <section>
+      <dt>HTML:</dt>
+      <dd>
+        HTML5 (Hypertext Markup Language 5) is a markup language used for
+        structuring and presenting hypertext documents on the World Wide Web. It
+        was the fifth and final[4] major HTML version that is now a retired
+        World Wide Web Consortium (W3C) recommendation. The current
+        specification is known as the HTML Living Standard. It is maintained by
+        the Web Hypertext Application Technology Working Group (WHATWG), a
+        consortium of the major browser vendors (Apple, Google, Mozilla, and
+        Microsoft). 
+      </dd>
+    </section>
+    <br>
+    <hr>
+    <br>
+    <article>
+      <p><b>Day-1 : </b>Introduction about HTML.</p>
+      <p><b>Day-2 : </b>Basic Tags in HTML.</p>
+      <p><b>Day-3 : </b>Formatting Tags in HTML.</p>
+      <p><b>Day-4 : </b>Marquee Tag in HTML.</p>
+      <p><b>Day-5 : </b>Elements and types of elements.</p>
+      <p><b>Day-6 : </b>List in HTML and Anchor Tags.</p>
+      <p><b>Day-7 : </b>Multimedia,Divs and span.</p>
+      <p><b>Day-8 : </b>Iframes and Nested Iframes.</p>
+      <p><b>Day-9 : </b>Tables its tags and attributes.</p>
+      <p><b>Day-10 : </b>Forms its type nad attributes.</p>
+
+    </article>
+      </div>
+
+      <div class="right-div">
+        <img src="assets/html structure.png" alt="">
+      </div>
+
+    </div>
+
+
+
+    <footer>
+      
+       <div class="f-text">
+         <p>Developed by <span>Sher Karthikeya Yadav</span></p>
+       </div>
+       
+       <div class="icons">
+         <a href="https://github.com/skyadav227"> <i class="fa-brands fa-github" style="color: #ffffff;"></i></a>
+         <a href="https://www.linkedin.com/in/s-karthikeya-yadav-009193226/"><i class="fa-brands fa-linkedin" style="color: #ffffff;"></i></a>
+        
+       </div>
+    </footer>
+   
+  </body>
+</html>

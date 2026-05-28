@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multimedia</title>
+
+  <style>
+    p{
+      font-size: 20px;
+      line-height: 25px;
+    }
+
+    ol > dd {
+      font-size: 20px;
+      line-height: 25px;
+    }
+
+    .audio-div{
+      width: 20%;
+      box-shadow: 0px 1px 10px rgb(0,0,0);
+      border-radius: 10px;
+      background-color: lightgray;
+    }
+    .audio-div > img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+    .audio-div > audio {
+      width: 100%;
+      background-color: lightgray;
+      border: 1px black solid;
+      border-radius: 20px;
+    }
+
+    .video-div{
+      width: 50%;
+      height: 50%;
+      border-radius: 50px;
+      box-shadow: 0px 7px 10px rgb(0,0,0);
+    }
+    .video-div > video {
+      width: 100%;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+  <center><h1>Multimedia</h1></center>
+  <br><br>
+  <p>
+    In HTML, multimedia elements are used to embed and display various types of
+    media content, such as images, audio, and video, within a webpage. The
+    primary tags used for multimedia in HTML include the &lt;img&gt; tag for
+    images, the &lt;audio&gt; tag for audio files, and the &lt;video&gt; tag
+    for video files. These tags allow web developers to enhance the user
+    experience by incorporating rich media content into their websites. The
+    &lt;img&gt; tag requires the 'src' attribute to specify the image source,
+    while the &lt;audio&gt; and &lt;video&gt; tags can include multiple source
+    files using the &lt;source&gt; tag to ensure compatibility across different
+    browsers.
+  </p>
+
+  <br><hr><br>
+
+  <center><h1>Types of Multimedia</h1></center>
+  <ol>
+    <li><h2>Images (&lt;img&gt; tag)</h2></li>
+    <dd>
+      The &lt;img&gt; tag is used to embed images in an HTML document. It
+      requires the 'src' attribute to specify the path to the image file and
+      the 'alt' attribute to provide alternative text for accessibility.
+    </dd>
+
+    <center>
+      <div>
+        <div>
+          <img src="assets/html.png" alt="">
+        </div>
+
+        <div>
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+        </div>
+
+        <div>
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+        </div>
+
+        <div>
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+        </div>
+
+        <div>
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+          <img src="assets/html.png" alt="">
+        </div>
+      </div>
+    </center>
+
+    <br><hr><br>
+
+    <li><h2>Audio (&lt;audio&gt; tag)</h2></li>
+    <dd>
+      The &lt;audio&gt; tag is used to embed audio content in an HTML document.
+      It can include multiple &lt;source&gt; tags to provide different audio
+      formats for better browser compatibility. The 'controls' attribute can be
+      added to display audio controls like play, pause, and volume.
+    </dd>
+
+    <br><br>
+    <center>
+      <div class="audio-div">
+        <img src="assets/Free bird.jpg" alt="">
+        <h3>Free Bird</h3>
+        <audio src="assets/Free Bird.mp3" controls></audio>
+      </div>
+    </center>
+
+    <br><br><hr><br>
+
+    <li><h2>Video (&lt;video&gt; tag)</h2></li>
+    <dd>
+      The &lt;video&gt; tag is used to embed video content in an HTML document.
+      Similar to the &lt;audio&gt; tag, it can include multiple &lt;source&gt;
+      tags for different video formats. The 'controls' attribute can be added to
+      provide video playback controls.
+    </dd>
+
+    <br><br>
+
+    <center>
+      <div class="video-div">
+        <video src="assets/video.mp4" controls poster="assets/thumbnail.jpg"></video>
+      </div>
+    </center>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marquee Tag</title>
+    <style>
+      
+
+      ol > dd {
+        font-size: 20px;
+        line-height: 25px;
+        padding-top: 15px;
+      }
+
+      marquee {
+        font-size: 30px;
+        font-weight: bold;
+        color: black;
+        background-color: orange;
+        height: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <center><h1>Marquee Tag</h1></center>
+
+    <dd>
+      The &lt;marquee&gt; HTML element is used to insert a scrolling area of
+      text. You can control what happens when the text reaches the edges of its
+      content area using its attributes.The HTML &lt;marquee&gt; element is
+      deprecated and its use is strongly discouraged. If you must create the
+      effect of scrolling text or continuous elements, consider using CSS
+      animations with CSS transforms instead of &lt;marquee&gt; elements to
+      smoothly animate content. Additionally, include the prefers-reduced-motion
+      CSS @media query to stop the animation based on user preference, thereby
+      improving user experience and accessibility.
+    </dd>
+<br>
+    <marquee behavior="" direction="" scrollamount="30">Marquee Tag</marquee>
+
+    <br><br><hr><br>
+
+    <center><h1>Attributes</h1></center>
+
+    <ol>
+      <li><b>behavior :</b></li>
+      <dd>
+        Specifies the scrolling type. It can take three values: scroll,
+        slide,and alternate.
+      </dd>
+
+      <br><hr><br>
+
+      <li><b>direction :</b></li>
+      <dd>
+        Specifies the direction of the scrolling text. It can take four values:
+        left, right, up, and down.
+      </dd>
+
+      <br><hr><br>
+
+      <li><b>scrollamount :</b></li>
+      <dd>
+        Specifies the speed of the scrolling text in pixels. The higher the
+        value, the faster the text scrolls.
+      </dd>
+
+      <br><hr><br>
+
+      <li><b>scrolldelay :</b></li>
+      <dd>
+        Specifies the delay between each scroll movement in milliseconds. The
+        higher the value, the slower the text scrolls.
+      </dd>
+
+      <br><hr><br>
+
+      <li><b>loop :</b></li>
+      <dd>
+        Specifies the number of times the scrolling text will loop. A value of
+        -1 means infinite looping.
+      </dd>
+    </ol>
+  </body>
+</html>
